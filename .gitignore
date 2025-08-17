@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+venv/
+
+# Environment variables (inside config folder)
+config/.env
+
+# IDE settings
+.vscode/
+.idea/
+
+# Logs and cache
+*.log
+*.out
+*.tmp
+*.cache/
+*.pytest_cache/
+*.mypy_cache/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Streamlit
+.streamlit/
+
+# FAISS vector store file
+faiss_store_openai.pkl
+
+# System files
+.DS_Store
+Thumbs.db
